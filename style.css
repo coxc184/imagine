@@ -1,0 +1,97 @@
+.oswald-<uniquifier> {
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+
+body{
+
+
+
+}
+
+.tooltip {
+  position: relative; /* Needed to position the tooltip text */
+  display: inline-block; /* Allows it to sit inline with other text */
+  font-size: 30px;
+  font-family: "Oswald";
+  position: relative;top: 350px;
+
+}
+
+/* The actual text that is initially hidden */
+.tooltiptext {
+  visibility: hidden; /* Hides the text by default */
+  width: 120px;
+  color: #000000;
+  text-align: center;
+  border-radius: 6px;
+  position: absolute; /* Positions it relative to the parent .tooltip */
+  z-index: 1; /* Ensures it appears above other content */
+  bottom: -300px; /* Position above the hovered text */
+  left: 400px;
+  margin-left: -60px; /* Centers the tooltip */
+  opacity: 0; /* Optional: initial opacity for a fade effect */
+  transition: opacity 0.3s; /* Optional: smooth transition */
+  width: 150px;
+}
+
+/* Show the tooltip text when hovering over the parent container */
+.tooltip:hover .tooltiptext {
+  visibility: visible; /* Makes the text visible */
+  opacity: 1; /* Optional: fades in the tooltip */
+  color: darkolivegreen;
+  font-size: small;
+}
+
+
+
+
+
+
+
+.illusion {
+  /* Position the container relative to its normal position */
+  position: relative;
+  /* Ensures the container only takes up the width of its content */
+  display: inline-block; 
+ font-size: 30px;
+  font-family: "Oswald";
+  position: relative;top: 350px;
+}
+
+.illusion .illusiontext {
+  /* Hide the tooltip text by default */
+  visibility: hidden; 
+  opacity: 0;
+  
+  /* Styling for the tooltip box */
+  width: 400px;
+  color: #000000;
+  text-align: center;
+
+  
+  /* Position the tooltip text */
+  position: absolute;
+  z-index: 1; /* Ensure it appears above other content */
+  bottom: 300px; /* Position it above the main text */
+  left: -400px;
+  margin-left: -60px; /* Use half of the width (120px/2 = 60px) to center it */
+  
+  /* Smooth transition for visibility change */
+  transition: opacity 0.3s;
+}
+
+/* Show the tooltip text when the parent container is hovered */
+.illusion:hover .illusiontext {
+  visibility: visible;
+  opacity: 1;
+  font-size: small;
+   color: darkolivegreen;
+}
+
+
+
+
